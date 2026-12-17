@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="KATVAŞ BLOCK resmi web sitesi. Oyun hakkında bilgi, destek ve gizlilik politikası.">
+<title>KATVAŞ | BLOCK — Resmî Site</title>
+<style>
+:root{color-scheme:dark;--bg:#090e1c;--panel:#111a2e;--panel2:#17233b;--text:#f4f7ff;--muted:#aab6ce;--line:rgba(255,255,255,.1);--a:#8b7cff;--b:#42d6c5;--gold:#ffd36e}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:radial-gradient(900px 500px at 85% -10%,rgba(111,93,255,.22),transparent 60%),radial-gradient(700px 450px at -10% 30%,rgba(40,211,191,.12),transparent 60%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit}.wrap{width:min(1100px,calc(100% - 36px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(9,14,28,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:900;letter-spacing:.12em}.mark{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--a),var(--b));display:grid;place-items:center;color:#08101e;font-weight:1000;box-shadow:0 8px 28px #6f5dff44}.links{display:flex;gap:22px;align-items:center}.links a{text-decoration:none;color:var(--muted);font-size:14px}.links a:hover,.links a.active{color:white}.menu{display:none;background:none;color:white;border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.hero{padding:82px 0 62px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:38px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--b);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--b);box-shadow:0 0 14px var(--b)}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.02;letter-spacing:-.055em;margin:18px 0}.gradient{background:linear-gradient(100deg,#fff 15%,#a99fff 55%,#65e6d5);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:18px;color:var(--muted);max-width:580px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:13px;padding:12px 19px;font-weight:800;font-size:14px;border:1px solid var(--line);transition:.2s}.btn.primary{background:linear-gradient(110deg,var(--a),#5b9bff);border:0;color:white;box-shadow:0 12px 30px #7160ff33}.btn:hover{transform:translateY(-2px)}.btn.secondary{background:#ffffff08;color:var(--text)}
+.game-art{min-height:320px;border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,#1c2850,#111a2e 65%);display:grid;place-items:center;position:relative;overflow:hidden;box-shadow:0 28px 80px #0007}.game-art:before,.game-art:after{content:"";position:absolute;border-radius:50%;filter:blur(1px)}.game-art:before{width:230px;height:230px;background:#8b7cff22;top:-70px;right:-45px}.game-art:after{width:180px;height:180px;background:#42d6c522;bottom:-70px;left:-45px}.tiles{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,58px);gap:9px;transform:rotate(-7deg)}.tile{height:58px;border-radius:15px;background:linear-gradient(145deg,#8d80ff,#5145c9);box-shadow:inset 0 2px 2px #ffffff55,0 9px 18px #0005}.tile:nth-child(3n){background:linear-gradient(145deg,#4ce0cf,#168d91)}.tile:nth-child(4n){background:linear-gradient(145deg,#ffcf70,#e68c37)}.tile:nth-child(5n){background:linear-gradient(145deg,#ff7eae,#c83d7d)}.tile:nth-child(6n){opacity:.25}
+section{padding:44px 0}.section-head{margin-bottom:22px}.kicker{color:var(--b);font-size:12px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.035em;margin:8px 0}.sub{color:var(--muted);max-width:680px;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(160deg,#17233b,#10182a);border:1px solid var(--line);border-radius:20px;padding:23px}.icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:#8b7cff20;color:#b9b0ff;font-size:21px;margin-bottom:16px}.card h3{margin:0 0 8px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:14px}.support{display:flex;align-items:center;justify-content:space-between;gap:22px;background:linear-gradient(110deg,#1c2850,#14283b);border:1px solid var(--line);border-radius:22px;padding:28px}.support p{color:var(--muted);margin:5px 0 0}.email{color:#a9fff0;text-decoration:none;font-weight:800;overflow-wrap:anywhere}
+.policy{background:linear-gradient(160deg,#111a2e,#0e1628);border:1px solid var(--line);border-radius:24px;padding:clamp(20px,4vw,38px)}.policy-top{display:flex;justify-content:space-between;gap:15px;align-items:flex-start;flex-wrap:wrap;margin-bottom:20px}.updated{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:6px 10px;border-radius:999px}.policy h3{font-size:17px;margin:26px 0 7px;color:#e4e8ff}.policy p,.policy li{color:#b9c4d9;font-size:14px}.policy ul{padding-left:21px}.notice{border-left:3px solid var(--gold);background:#ffd36e0d;padding:13px 16px;border-radius:0 12px 12px 0;color:#d9d1b8;font-size:13px;margin:18px 0}
+footer{margin-top:48px;border-top:1px solid var(--line);padding:26px 0 38px;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:56px 0 34px;gap:26px}.game-art{min-height:245px}.tiles{grid-template-columns:repeat(4,48px);gap:7px}.tile{height:48px;border-radius:12px}.cards{grid-template-columns:1fr}.support{align-items:flex-start;flex-direction:column}.links{display:none;position:absolute;top:71px;left:0;right:0;padding:18px;background:#0c1324;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#anasayfa"><span class="mark">K</span><span>KATVAŞ</span></a>
+  <button class="menu" id="menuBtn" aria-label="Menüyü aç">Menü ☰</button>
+  <nav class="links" id="navLinks" aria-label="Ana menü">
+   <a href="#oyun">Oyun</a><a href="#destek">Destek</a><a href="#hakkimizda">Hakkımızda</a><a href="#gizlilik-politikasi">Gizlilik Politikası</a>
+  </nav>
+ </div>
+</header>
+<main id="anasayfa">
+ <div class="wrap hero">
+  <div>
+   <div class="eyebrow"><span class="dot"></span> KATVAŞ GAME STUDIO</div>
+   <h1><span class="gradient">Oyun dünyana</span><br>hoş geldin.</h1>
+   <p class="lead">KATVAŞ BLOCK hakkında bilgiye, desteğe ve gizlilik politikamıza tek bir yerden ulaş.</p>
+   <div class="actions"><a class="btn primary" href="#oyun">Oyunu keşfet</a><a class="btn secondary" href="#gizlilik-politikasi">Gizlilik politikası</a></div>
+  </div>
+  <div class="game-art" aria-label="Renkli bloklardan oluşan oyun görseli">
+   <div class="tiles"><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span><span class="tile"></span></div>
+  </div>
+ </div>
+ <section id="oyun"><div class="wrap">
+  <div class="section-head"><div class="kicker">OYUNUMUZ</div><h2>KATVAŞ BLOCK</h2><p class="sub">Blokları yerleştir, alanı akıllıca kullan ve kendi oyun stratejini oluştur.</p></div>
+  <div class="cards">
+   <article class="card"><div class="icon">▦</div><h3>Blok bulmacası</h3><p>Odaklanmanı ve plan yapmanı gerektiren blok tabanlı oyun deneyimi.</p></article>
+   <article class="card"><div class="icon">✦</div><h3>Kolay erişim</h3><p>Oyunla ilgili destek ve önemli bilgilere bu resmî web sayfasından ulaşabilirsin.</p></article>
+   <article class="card"><div class="icon">⌁</div><h3>Gizliliğe önem</h3><p>Uygulamanın veri kullanımı hakkında ayrıntıları gizlilik politikamızda bulabilirsin.</p></article>
+  </div>
+ </div></section>
+ <section id="destek"><div class="wrap">
+  <div class="section-head"><div class="kicker">YANINDAYIZ</div><h2>Destek ve iletişim</h2><p class="sub">Hata bildirimi, öneri veya gizlilik taleplerin için e-posta gönderebilirsin.</p></div>
+  <div class="support"><div><h3 style="margin:0">KATVAŞ Destek</h3><p>E-postana oyun adını ve cihaz modelini eklemen bize yardımcı olur.</p><a class="email" href="mailto:katvasgames@gmail.com?subject=KATVA%C5%9E%20BLOCK%20Destek">katvasgames@gmail.com</a></div><a class="btn primary" href="mailto:katvasgames@gmail.com?subject=KATVA%C5%9E%20BLOCK%20Destek">E-posta gönder ↗</a></div>
+ </div></section>
+ <section id="hakkimizda"><div class="wrap">
+  <div class="section-head"><div class="kicker">HAKKIMIZDA</div><h2>KATVAŞ hakkında</h2><p class="sub">KATVAŞ, mobil oyun projeleri geliştiren bağımsız bir oyun markasıdır. Amacımız, oyunculara anlaşılır, keyifli ve erişilebilir oyun deneyimleri sunmaktır.</p></div>
+ </div></section>
+ <section id="gizlilik-politikasi"><div class="wrap">
+  <div class="section-head"><div class="kicker">ŞEFFAFLIK</div><h2>Gizlilik Politikası</h2><p class="sub">KATVAŞ BLOCK uygulamasının gizlilik ve veri işleme açıklamaları.</p></div>
+  <article class="policy">
+   <div class="policy-top"><div><strong>KATVAŞ BLOCK — Gizlilik Politikası</strong><p style="margin:5px 0 0;color:var(--muted);font-size:13px">Bu metin KATVAŞ BLOCK mobil uygulaması için hazırlanmıştır.</p></div><span class="updated">Son güncelleme: 17 Aralık 2026</span></div>
+   <h3>1. Genel açıklama</h3>
+   <p>Bu Gizlilik Politikası, KATVAŞ tarafından sunulan KATVAŞ BLOCK mobil uygulamasında kişisel verilerin ve teknik bilgilerin nasıl işlenebileceğini açıklar. Uygulamanın kullandığı özellikler ve hizmetler sürümlere göre değişebilir. Yalnızca uygulamada gerçekten etkin olan özellikler kapsamında veri işlenir.</p>
+   <h3>2. İşlenebilecek bilgiler</h3>
+   <p>Uygulamanın çalışması, güvenliği ve hata ayıklama süreçleri kapsamında; cihaz modeli, işletim sistemi ve uygulama sürümü, dil ve genel teknik tanılama bilgileri gibi veriler işlenebilir. Oyun ilerlemesi ve ayarlar cihaz üzerinde saklanabilir. Bu bilgilerin sunucuya aktarılması, yalnızca uygulamada çevrimiçi bir özellik kullanılıyorsa söz konusu olur.</p>
+   <h3>3. Reklamlar ve üçüncü taraf hizmetler</h3>
+   <p>Uygulamada reklam gösterimi etkinse, reklamların sunulması ve ölçülmesi için Google AdMob gibi üçüncü taraf reklam hizmetleri kullanılabilir. Bu hizmetler kendi teknolojileri aracılığıyla reklam tanımlayıcısı, IP adresi, cihaz ve reklam etkileşimi bilgilerini işleyebilir. Kullanılan hizmetlerin veri uygulamaları ilgili sağlayıcıların kendi gizlilik politikalarına tabidir.</p>
+   <p>Google gizlilik açıklaması: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a>.</p>
+   <h3>4. Verilerin kullanım amaçları</h3>
+   <ul><li>Uygulamanın ve oyun özelliklerinin çalışmasını sağlamak,</li><li>Hataları tespit etmek ve uygulama performansını geliştirmek,</li><li>Etkinleştirilmişse reklamları sunmak ve reklam performansını ölçmek,</li><li>Kullanıcının destek taleplerine yanıt vermek.</li></ul>
+   <h3>5. Verilerin saklanması ve güvenliği</h3>
+   <p>Uygulama verileri, kullanılan özelliğe bağlı olarak cihazda veya ilgili hizmet sağlayıcının sistemlerinde saklanabilir. Verilerin korunması için makul güvenlik önlemleri uygulanır. İnternet üzerinden hiçbir aktarım veya elektronik saklama yöntemi tamamen risksiz değildir.</p>
+   <h3>6. Çocukların gizliliği</h3>
+   <p>Uygulama çocuklara yönelik olarak tasarlanmışsa veya çocuklar tarafından kullanılabilecekse, yaşa uygun veri ve reklam ayarlarının uygulanması gerekir. Ebeveynler veya yasal temsilciler, çocuklarının kişisel verileriyle ilgili taleplerini aşağıdaki iletişim adresine iletebilir.</p>
+   <h3>7. Veri talepleri ve iletişim</h3>
+   <p>Gizlilik politikası, kişisel veriler veya veri silme talepleri için bizimle iletişime geçebilirsin. Talebinde uygulama adını ve konuyu belirtmen yeterlidir.</p>
+   <p><strong>E-posta:</strong> <a class="email" href="mailto:katvasgames@gmail.com?subject=KATVA%C5%9E%20BLOCK%20Gizlilik%20Talebi">katvasgames@gmail.com</a></p>
+   <h3>8. Politika değişiklikleri</h3>
+   <p>Uygulama özellikleri veya yasal gereklilikler değiştiğinde bu politika güncellenebilir. Güncel metin bu web sayfasında yayımlanır.</p>
+   <div class="notice">Önemli: Bu politika taslağı yayına alınmadan önce KATVAŞ BLOCK APK’sında gerçekten kullanılan reklam, analiz, giriş ve çevrimiçi hizmet SDK’larıyla karşılaştırılmalıdır. Google Play Console’daki Veri güvenliği beyanı da uygulamanın gerçek davranışıyla aynı olmalıdır.</div>
+  </article>
+ </div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 KATVAŞ. Tüm hakları saklıdır.</span><span><a href="#gizlilik-politikasi">Gizlilik Politikası</a> · <a href="#destek">Destek</a></span></div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+</script>
+</body>
+</html>
